@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-POGY001221MMSLRSA5
+POGY001221MMSLRSA5
